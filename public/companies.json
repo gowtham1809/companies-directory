@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "name": "Frontlines Edutech",
+    "location": "Kurnool, Andhra Pradesh",
+    "industry": "Edutech",
+    "employees": 100,
+    "website": "https://www.frontlinesedutech.com/",
+    "founded": 2021
+  },
+  {
+    "id": "2",
+    "name": "Tap Academy",
+    "location": "Bangalore, Karnataka",
+    "industry": "Edutech",
+    "employees": 250,
+    "website": "https://thetapacademy.com/",
+    "founded": 2018
+  },
+  {
+    "id": "3",
+    "name": "Cognizant Technology Solutions",
+    "location": "Bangalore, Karnataka",
+    "industry": "Software",
+    "employees": 80,
+    "website": "https://www.cognizant.com/",
+    "founded": 1994
+  },
+  {
+    "id": "4",
+    "name": "Infomatica",
+    "location": "Chennai, Tamil Nadu",
+    "industry": "Software",
+    "employees": 320,
+    "website": "https://infomatica.com/",
+    "founded": 2019
+  },
+  {
+    "id": "5",
+    "name": "Infosys",
+    "location": "Pune, Maharashtra",
+    "industry": "Software",
+    "employees": 220,
+    "website": "https://www.infosys.com/",
+    "founded": 1981
+  },
+  {
+    "id": "6",
+    "name": "BrightLearn Academy",
+    "location": "Delhi, NCR",
+    "industry": "Edutech",
+    "employees": 150,
+    "website": "https://www.brightlearn.in/",
+    "founded": 2020
+  },
+  {
+    "id": "7",
+    "name": "Cloudify Systems",
+    "location": "Kochi, Kerala",
+    "industry": "Cloud",
+    "employees": 90,
+    "website": "https://www.cloudifysystems.com/",
+    "founded": 2022
+  },
+  {
+    "id": "8",
+    "name": "HarvestSmart Agrotech",
+    "location": "Ludhiana, Punjab",
+    "industry": "Agriculture",
+    "employees": 60,
+    "website": "https://www.harvestsmart.com/",
+    "founded": 2015
+  },
+  {
+    "id": "9",
+    "name": "StreamLine Media",
+    "location": "Mumbai, Maharashtra",
+    "industry": "Media",
+    "employees": 180,
+    "website": "https://www.streamlinemedia.in/",
+    "founded": 2014
+  },
+  {
+    "id": "10",
+    "name": "EPAM Systems",
+    "location": "Gurugram, Haryana",
+    "industry": "Software",
+    "employees": 400,
+    "website": "https://www.epam.com/",
+    "founded": 1993
+  },
+  {
+    "id": "11",
+    "name": "AgriNova Biotech",
+    "location": "Indore, Madhya Pradesh",
+    "industry": "Agriculture",
+    "employees": 70,
+    "website": "https://www.agrinova.in/",
+    "founded": 2018
+  },
+  {
+    "id": "12",
+    "name": "MediaHive Studios",
+    "location": "Kolkata, West Bengal",
+    "industry": "Media",
+    "employees": 120,
+    "website": "https://www.mediahive.in/",
+    "founded": 2016
+  },
+  {
+    "id": "13",
+    "name": "AVASOFT Solutions",
+    "location": "Chennai, Tamil Nadu",
+    "industry": "Software",
+    "employees": 350,
+    "website": "https://www.avasoft.com/",
+    "founded": 2015
+  },
+  {
+    "id": "14",
+    "name": "GUVI",
+    "location": "Chennai, Tamil Nadu",
+    "industry": "Edutech",
+    "employees": 110,
+    "website": "https://www.guvi.in/",
+    "founded": 2014
+  },
+  {
+    "id": "15",
+    "name": "ClearCloud Tech",
+    "location": "Ahmedabad, Gujarat",
+    "industry": "Cloud",
+    "employees": 210,
+    "website": "https://www.clearcloudtech.in/",
+    "founded": 2017
+  },
+  {
+    "id": "16",
+    "name": "MediNova Diagnostics",
+    "location": "Bhubaneswar, Odisha",
+    "industry": "Healthcare",
+    "employees": 95,
+    "website": "https://www.medinova.in/",
+    "founded": 2013
+  },
+  {
+    "id": "17",
+    "name": "FarmLink Organics",
+    "location": "Coimbatore, Tamil Nadu",
+    "industry": "Agriculture",
+    "employees": 65,
+    "website": "https://www.farmlinkorganics.com/",
+    "founded": 2020
+  },
+  {
+    "id": "18",
+    "name": "VisionMedia Network",
+    "location": "Bangalore, Karnataka",
+    "industry": "Media",
+    "employees": 140,
+    "website": "https://www.visionmedianetwork.com/",
+    "founded": 2018
+  },
+  {
+    "id": "19",
+    "name": "HealthSync Systems",
+    "location": "Trivandrum, Kerala",
+    "industry": "Healthcare",
+    "employees": 130,
+    "website": "https://www.healthsyncsystems.in/",
+    "founded": 2019
+  },
+  {
+    "id": "20",
+    "name": "EduMentor Technologies",
+    "location": "Visakhapatnam, Andhra Pradesh",
+    "industry": "Edutech",
+    "employees": 85,
+    "website": "https://www.edumentor.in/",
+    "founded": 2022
+  }
+]
