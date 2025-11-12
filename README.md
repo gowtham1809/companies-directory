@@ -2,7 +2,7 @@
 
 A small, client-side React app (Vite) for browsing and filtering a static JSON dataset of companies. It demonstrates list and grid views, client-side filtering/searching, and a simple component architecture suitable for demos, prototypes, or learning projects.
 
-Deployed URL : https://company-directory-kohl.vercel.app/
+Deployed URL : [https://companies-directory-beta.vercel.app/](https://companies-directory-beta.vercel.app/)
 
 ---
 
